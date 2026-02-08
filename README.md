@@ -2,7 +2,7 @@
 
 AI-powered Chrome extension to help you solve LeetCode problems with hints, solutions, and interactive chat.
 
-![LeetGoat](icons/goat-svgrepo-com.svg)
+![LeetGoat]
 
 ## Features
 
