@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeetGoat</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="popup-page">
+    <div class="popup-container">
+        <div class="popup-header">
+            <div class="logo-small">
+                <img src="icons/goat-svgrepo-com.svg" alt="LeetGoat" class="logo-img">
+                <span class="logo-text">LeetGoat</span>
+            </div>
+        </div>
+
+        <div class="welcome-section">
+            <h2>Welcome!</h2>
+            <p>Get AI-powered help with your LeetCode problems</p>
+        </div>
+
+        <div id="notOnLeetcode" class="warning-section hidden">
+            <p>⚠️ Please navigate to a LeetCode problem page to use this extension.</p>
+        </div>
+
+        <div id="noApiKey" class="warning-section hidden">
+            <p>⚠️ API key not configured.</p>
+            <button id="setupBtn" class="btn btn-secondary btn-sm">Setup API Key</button>
+        </div>
+
+        <div id="actionButtons" class="action-buttons">
+            <button id="hintBtn" class="btn btn-action hint-btn">
+                <span class="btn-icon">💡</span>
+                <span class="btn-text">Give Hint</span>
+                <span class="btn-desc">Get strategic hints</span>
+            </button>
+
+            <button id="solutionBtn" class="btn btn-action solution-btn">
+                <span class="btn-icon">📝</span>
+                <span class="btn-text">Give Solution</span>
+                <span class="btn-desc">Full explained solution</span>
+            </button>
+
+            <button id="chatBtn" class="btn btn-action chat-btn">
+                <span class="btn-icon">💬</span>
+                <span class="btn-text">Chat</span>
+                <span class="btn-desc">Ask follow-up questions</span>
+            </button>
+        </div>
+
+        <div class="popup-footer">
+            <button id="settingsBtn" class="icon-btn-small" title="Settings">⚙️</button>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

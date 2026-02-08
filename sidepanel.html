@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeetGoat</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="sidepanel-page">
+    <div class="sidepanel-container">
+        <div class="sidepanel-header">
+            <div class="header-content">
+                <img src="icons/goat-svgrepo-com.svg" alt="LeetGoat" class="logo-img">
+                <h1>LeetGoat</h1>
+            </div>
+            <div class="header-actions">
+                <button id="minimizeBtn" class="icon-btn" title="Minimize (content will be preserved)">➖</button>
+                <button id="closeBtn" class="icon-btn" title="Close">✕</button>
+            </div>
+        </div>
+
+        <div id="problemInfo" class="problem-info">
+            <h2 id="problemTitle">Loading...</h2>
+            <span id="problemLanguage" class="language-badge">-</span>
+        </div>
+
+        <div id="modeIndicator" class="mode-indicator">
+            <span id="modeIcon">💡</span>
+            <span id="modeText">Hint Mode</span>
+        </div>
+
+        <div id="loadingState" class="loading-state">
+            <div class="spinner"></div>
+            <p>Generating response...</p>
+        </div>
+
+        <div id="contentArea" class="content-area hidden">
+            <div id="responseContent" class="response-content"></div>
+        </div>
+
+        <div id="chatArea" class="chat-area hidden">
+            <div id="chatMessages" class="chat-messages"></div>
+            <div class="chat-input-container">
+                <textarea id="chatInput" placeholder="Ask a follow-up question..." rows="2"></textarea>
+                <button id="sendBtn" class="btn btn-primary btn-sm">
+                    <span>Send</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="errorState" class="error-state hidden">
+            <span class="error-icon">❌</span>
+            <p id="errorMessage">An error occurred</p>
+            <button id="retryBtn" class="btn btn-secondary btn-sm">Retry</button>
+        </div>
+    </div>
+
+    <script src="ai-service.js"></script>
+    <script src="sidepanel.js"></script>
+</body>
+
+</html>
